@@ -17,10 +17,12 @@ startBtn.addEventListener('click', function() {
 
 stopBtn.addEventListener('click', function() {
     clearInterval(timerId);
+    timerId = null;
 });
 
 resetBtn.addEventListener('click', function() {
     clearInterval(timerId);
+    timerId = null;
     timerdisplay.innerHTML = `00 : 00 : 00`;
     msec = secs = mins = 0;
 });
